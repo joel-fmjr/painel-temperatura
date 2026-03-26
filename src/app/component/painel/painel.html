@@ -1,0 +1,9 @@
+<section>
+	<h2>Painel</h2>
+	<p>Temperatura atual: <strong>{{ temperatura() }}°C</strong></p>
+
+	<button type="button" (click)="decrement()">Esfriar (-10)</button>
+	<button type="button" (click)="increment()">Aquecer (+10)</button>
+</section>
+
+<app-alarme [temperatura]="temperatura()" />
